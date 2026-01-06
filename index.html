@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Mon portfolio</title>
+        <meta type="description" content="Ceci est mon portfolio">
+        <link rel="stylesheet" href="styles/styles.css" type="text/css">
+    </head>
+
+    <body>
+
+        <nav class="navbar">
+    <div class="nav-container">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    </nav>
+    
+    <!-- Section À Propos -->
+     <img src="img/monde.jpg" alt="img">
+    <section id="about">
+        <h1>À Propos de Moi</h1>
+        <p>Je suis un développeur passionné à la recherche d'expérience dans la création de solutions web créatives et vivantes. J'aime transformer des idées complexes en interfaces utilisateur intuitives et performantes.</p>
+        <!-- Ajoutez d'autres détails : compétences, objectifs, etc. -->
+    </section>
+
+    <!-- Section Travail (Expérience Professionnelle) -->
+    <section id="work">
+        <h1>Mon Expérience</h1>
+        <article>
+            <h2>Développeur Web Apprenti - Gomycode</h2>
+            <p>Dec 2025 - Présent</p>
+        </article>
+        <!-- Ajoutez d'autres expériences ici -->
+    </section>
+
+    <!-- Section CV (Formation, Compétences) -->
+    <section id="resume">
+        <h1>Mon Parcours</h1>
+        <h2>Formation</h2>
+        <p>Formation de développeur web - Gomycode 2025</p>
+        <h2>Compétences Clés</h2>
+        <p>APPRENDS PAR TOUS LES MOYENS</p>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact">
+        <h1>Contactez-moi</h1>
+        <form action="process.php" method="POST"> <!-- `process.php` est un exemple de script backend -->
+            <div>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+            <div>
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="sujet">Sujet :</label>
+                <input type="text" id="sujet" name="sujet">
+            </div>
+            <div>
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>À propos</h4>
+            <p>Informations sur notre entreprise.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Liens utiles</h4>
+            <ul>
+                <li><a href="#">Politique de confidentialité</a></li>
+                <li><a href="#">Conditions d'utilisation</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Suivez-nous</h4>
+            <p>Icônes ou liens vers les réseaux sociaux.</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Votre Entreprise. Tous droits réservés.</p>
+    </div>
+    <iframe width="961" height="540" src="https://www.youtube.com/embed/okGPcoToS3Y?list=RDokGPcoToS3Y" title="Watch Dogs 2: Main Menu Background Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</footer>
+
+
+</body>
+</html>
